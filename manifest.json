@@ -1,0 +1,181 @@
+{
+  "lastUpdated": 1780296726690,
+  "skills": [
+    {
+      "skillId": "skill_012b3HZ3LAjgARskZXE8HvCa",
+      "name": "textbook-author",
+      "description": "Use this skill whenever the user is authoring a chapter, section, worked example set, or problem set for a university-level textbook in mathematics, physics, or an engineering discipline (thermal/thermodynamics, fluid mechanics, heat transfer, mechanics, electrical, etc.). Trigger it for requests like \"draft the chapter on the second law,\" \"write a section introducing the heat equation,\" \"generate 12 graded problems on Rankine cycles,\" or \"turn these lecture notes into textbook prose.\" Produces clean, pedagogically structured, LaTeX-ready material with rigorous notation discipline and explicit verification flags. Also governs the lawful use of reference textbooks: references may be used to confirm the field's standard scope and to verify mathematical correctness, but NEVER as a template whose structure, examples, exercises, or expression are paraphrased or \"reworded.\" Does NOT replace expert review.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-28T15:03:59.789305Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01QUqRPsApRxY8vYAUYyaf7W",
+      "name": "ai-company-strategic-report",
+      "description": "Generate decision-grade strategic intelligence reports on large AI and AI-adjacent companies (e.g. Microsoft, OpenAI, Anthropic, Google DeepMind, Meta, NVIDIA, Amazon, Tesla, SpaceX, xAI, Apple, Oracle, Mistral). Use this skill whenever the user names one or more such companies and wants strategic analysis, a competitive read, an investor or board memo, a market-entry or partnership assessment, a SWOT, a risk memo, or a \"what should I watch\" briefing — even if they just say \"analyze X\" or \"compare X and Y\" without saying the word \"report.\" Also trigger for due-diligence framing, \"what's the moat,\" \"are they winning,\" \"bull vs bear case,\" or AI-landscape questions about specific named firms. Do NOT use for generic market trends with no named company, for pure financial-statement bookkeeping, or for breaking-news summaries.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-26T17:10:23.167859Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_015w7787Q1mFXL33m67L7ciB",
+      "name": "technical-research-report",
+      "description": "Produce professional, engineering-grade technical research reports on a specific field or technology, delivered as a polished PDF. Use whenever the user wants to analyze or report on a technical, scientific, engineering, manufacturing, materials, chemical-process, or R&D topic — including state-of-the-art reviews, feasibility studies, method or material comparisons, scientific-paper or patent analysis, process design and scale-up, and techno-economic feasibility. Trigger it especially for any request involving a minimum viable product (MVP), a bill of materials (BOM), or an R&D / prototype budget. Use it even when the user never says \"report\" — e.g. \"is it feasible to build X?\", \"compare these two fabrication methods\", \"what would a prototype of Y cost\", \"analyze this paper/patent\", \"scope an R&D project for Z\". Defaults to deep technical depth for an engineering / R&D audience and verifies key facts, current state of the art, standards, and pricing with web search.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-25T16:56:45.522075Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01La82aJQ4vd8EGRbGuxjaHH",
+      "name": "fullstack-cover-letter",
+      "description": "Write a sharp, specific cover letter for a senior full-stack developer, working from a job description or a screenshot of a job posting, with no resume required. Trigger whenever the user shares a software/engineering job posting (pasted text, a link, or a screenshot from a jobsite or careers page) and wants a cover letter, or pastes a JD and says things like 'write me a cover letter for this', 'help me apply', or 'draft an application letter'. Two modes. Mode A (default, no resume) produces a plain-text letter shaped around the JD, using bracketed placeholders only for personal facts the user must fill in. Mode B (only when the user attaches a base resume AND asks to tailor it) produces the letter PLUS a tailored resume as a PDF. Specialized for senior full-stack roles, so it speaks fluently about end-to-end features, system design, the modern web stack, and technical leadership. If a base resume is attached but tailoring isn't requested, default to cover-letter-only and offer the resume as follow-up.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-22T02:54:28.280590Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_015S369AsK1HXVckFVkJKyZ5",
+      "name": "patent-technology-investigation",
+      "description": "Investigate the major technologies disclosed in patents within a specified technical field — finding the key patents in that field and extracting their materials, compositions, concentrations, process parameters (temperature, pressure, time, pH), device structure, dimensions, tolerances, and performance data — so the technologies can be cited in research or evaluated for licensing. Use this skill whenever the user names a technology field, application, or product type (e.g., \"adhesives for concrete\", \"lithium battery separators\", \"anti-icing coatings\") and asks to survey the patent landscape, find major patent technologies, make a patent technology report, or license-in technology. Also use when the user names specific patents and wants a technical breakdown of materials, processes, devices, or performance. Trigger on technology transfer evaluations, R&D landscape scans, and patent literature reviews. Do NOT use for novelty searches, claim charts, or FTO — patent-prior-art-search handles those.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-19T15:45:12.213651Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01Gf1PhxXExTGm5H7PD6twJb",
+      "name": "patent-prior-art-search",
+      "description": "Conduct a thorough prior art search for an invention or product idea, producing an element-by-element novelty analysis, a claim chart against the closest references, and design-around suggestions. Use this skill whenever the user describes a product, technology, invention, or feature and asks anything resembling \"is this patentable\", \"find prior art\", \"has this been done before\", \"what patents cover X\", \"novelty search\", \"patent search\", or shares an invention description and wants to know what already exists. Also use proactively whenever the user mentions filing a patent, drafting claims, evaluating whether an idea is new, or clearing a technology before R&D investment, even if they don't use the term \"prior art\".",
+      "creatorType": "user",
+      "updatedAt": "2026-05-19T11:38:08.552586Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01Fpw6Bg8sY8zTpXtgr6YVjp",
+      "name": "ceo-interview",
+      "description": "End-to-end support for CEO or founder interviews — the final, high-stakes conversation where the candidate is evaluated on ownership of outcomes, business judgment, mission alignment, and presence under pressure. Use this skill whenever the user mentions an interview with a CEO, founder, co-founder, executive chairman, or the final round with a top executive, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a final round with the CEO, pastes a CEO-style question mid-interview (\"what would you change about us\"), asks how to handle business judgment questions, or asks how to come across with the right energy and presence. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, technical interviews, hiring manager interviews, or CTO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-18T23:52:40.972595Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01NhWxh9prBBKmCzRVYvd2vJ",
+      "name": "cto-interview",
+      "description": "End-to-end support for CTO or VP Engineering interviews — the strategic conversation with the top technical leader, evaluating architectural judgment at organizational scale, technical worldview, position-taking, and cultural contribution. Use this skill whenever the user mentions an interview with a CTO, VP Engineering, VPE, chief technology officer, head of engineering, or executive technical interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for a senior engineering leadership role and mentions an exec round, pastes a strategic question mid-interview (\"what's your view on X technology\"), or asks how to hold a position under pushback. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, individual contributor technical interviews, hiring manager interviews, or CEO/founder interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-18T23:52:37.549926Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01RNQ1fqWBtuzGTSsTGvDd8L",
+      "name": "hiring-manager-interview",
+      "description": "End-to-end support for hiring manager interviews — the conversation with the person the candidate would directly report to. Use this skill whenever the user mentions a hiring manager interview, HM interview, manager interview, interview with their future boss, behavioral interview, or STAR interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the hiring manager, pastes a behavioral question mid-interview, asks how to handle \"tell me about a time when…\" questions, or asks for help with STAR stories. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, deep technical interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-18T23:52:17.027023Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01WMNWvrLv35Wnw24hvQDZNv",
+      "name": "recruiter-screen",
+      "description": "End-to-end support for recruiter screens — the 20-30 minute first call with an internal recruiter or HR partner, before any technical or hiring-manager round. Use this skill whenever the user mentions a recruiter call, recruiter screen, HR screen, phone screen with a recruiter, talent acquisition call, or first round screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the recruiter, pastes a recruiter's question mid-call, or asks how to handle compensation questions, \"why are you leaving,\" tenure gaps, or other recruiter-specific topics. Handles three phases — prep (PDF), live answers in chat (plain text), and post-call debrief (PDF). Do not use for technical interviews, hiring manager interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-18T23:52:12.750024Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01S6cveXcyDBpxcyCbTQ3pLu",
+      "name": "technical-interview",
+      "description": "End-to-end support for technical interviews — the deep-engineering rounds with engineers, architects, staff/principal-level technical screens, and system-design conversations. Use this skill whenever the user mentions a technical interview, engineering interview, system design interview, coding interview, architecture round, or technical screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for an engineering role and asks for interview prep, pastes a technical interview question mid-conversation, or says \"I just had my technical interview.\" Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use this skill for recruiter screens, hiring manager interviews, CTO/VP Engineering interviews, or CEO/founder interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-18T23:39:42.782309Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01UCaZJyV4SPsDnkLYsJsSgp",
+      "name": "interview-support",
+      "description": "End-to-end interview support for a specific job application. Use this skill whenever the user provides a job description, their resume, or a company website and asks for help preparing for an interview, practicing answers, getting real-time help during a live interview, or writing a post-interview report. Also trigger whenever the user mentions an upcoming interview, asks for interview prep or a mock interview, says they're interviewing now or today, pastes or screenshots an interviewer's question during a live interview, or asks for a post-interview debrief. Handles three phases — pre-interview prep producing a PDF of expected questions and answers in the candidate's voice using their resume, real-time in-interview support providing brief spoken-English answers of about three to four sentences, and a post-interview PDF report serving as both a self-debrief and a guide for future applicants. Covers behavioral, technical, and general interviews.",
+      "creatorType": "user",
+      "updatedAt": "2026-05-11T13:36:22.276869Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01W5L6MUMCTQXgNu9gYUkaZM",
+      "name": "linkedin-cold-message",
+      "description": "Generate LinkedIn cold outreach messages — a connection request note (≤300 chars), a follow-up direct message, and an InMail — to contact recruiters, HR, hiring managers, CTOs, CEOs, founders, or other targets about remote job opportunities. Trigger this skill whenever the user shares a person's LinkedIn profile (URL or pasted content) along with information about that person and wants help reaching out, even if they don't explicitly say \"write a cold message.\" Phrases like \"help me reach out to this person,\" \"draft a message for [name],\" \"I want to contact this CTO,\" \"here's their LinkedIn profile and company info,\" or simply pasting profile content + recipient info should all activate this skill. Use it any time the goal is convincing a stranger on LinkedIn to accept a connection and engage in a job-related conversation.",
+      "creatorType": "user",
+      "updatedAt": "2026-04-28T08:29:50.897545Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01WaarRsQoyjXSGoUHnsicvp",
+      "name": "resume-tailor",
+      "description": "Generate a tailored .docx resume AND a matching plain-text cover letter that rewrite a candidate's base resume to fit a specific job description. Trigger this skill whenever the user provides BOTH a job description AND a base/original resume (in any format — pasted text, .pdf, .docx, .txt, or screenshot) and is applying or wants help applying to that job. Triggers on phrases like \"tailor my resume,\" \"customize this resume for this job,\" \"make a resume for this position,\" \"rewrite my resume for X role,\" \"help me apply to this job,\" \"write me a cover letter for this,\" or any time the user shares a job posting alongside their existing resume. ALWAYS produces both deliverables together — a polished .docx resume and a plain-text cover letter — keeping every personal fact intact while emphasizing JD-relevant skills and experience in natural, human-sounding language.",
+      "creatorType": "user",
+      "updatedAt": "2026-04-28T02:00:54.125439Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "creatorType": "anthropic",
+      "updatedAt": "2026-05-28T20:35:52.153455Z",
+      "enabled": true
+    },
+    {
+      "skillId": "xlsx",
+      "name": "xlsx",
+      "description": "**Excel Spreadsheet Handler**: Comprehensive Microsoft Excel (.xlsx) document creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization\n  - MANDATORY TRIGGERS: Excel, spreadsheet, .xlsx, data table, budget, financial model, chart, graph, tabular data, xls\n",
+      "creatorType": "anthropic",
+      "updatedAt": "2026-02-03T15:09:44.321438Z",
+      "enabled": true
+    },
+    {
+      "skillId": "pptx",
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates, layouts, speaker notes, or comments. Trigger whenever the user mentions \"deck,\" \"slides,\" \"presentation,\" or references a .pptx filename, regardless of what they plan to do with the content afterward. If a .pptx file needs to be opened, created, or touched, use this skill.",
+      "creatorType": "anthropic",
+      "updatedAt": "2026-03-04T20:23:13.689841Z",
+      "enabled": true
+    },
+    {
+      "skillId": "pdf",
+      "name": "pdf",
+      "description": "**PDF Processing**: Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms.\n  - MANDATORY TRIGGERS: PDF, .pdf, form, extract, merge, split\n",
+      "creatorType": "anthropic",
+      "updatedAt": "2026-02-03T15:09:44.302893Z",
+      "enabled": true
+    },
+    {
+      "skillId": "docx",
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation.",
+      "creatorType": "anthropic",
+      "updatedAt": "2026-03-04T20:23:13.681096Z",
+      "enabled": true
+    },
+    {
+      "skillId": "schedule",
+      "name": "schedule",
+      "description": "Create or update a scheduled task that runs automatically. Use when the user says things like \"every day\", \"each morning\", \"remind me in an hour\", \"run this at noon\", or wants to reschedule an existing task.",
+      "creatorType": "anthropic",
+      "updatedAt": null,
+      "enabled": true
+    },
+    {
+      "skillId": "setup-cowork",
+      "name": "setup-cowork",
+      "description": "Guided Cowork setup — install role-matched plugins, connect your tools, try a skill.",
+      "creatorType": "anthropic",
+      "updatedAt": null,
+      "enabled": true
+    },
+    {
+      "skillId": "consolidate-memory",
+      "name": "consolidate-memory",
+      "description": "Reflective pass over your memory files — merge duplicates, fix stale facts, prune the index.",
+      "creatorType": "anthropic",
+      "updatedAt": null,
+      "enabled": true
+    }
+  ]
+}
