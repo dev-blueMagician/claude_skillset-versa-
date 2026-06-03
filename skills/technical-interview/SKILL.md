@@ -128,6 +128,9 @@ Read `/mnt/skills/public/pdf/SKILL.md` before generating the PDF. Use a clean, r
 - **Never speculate beyond public professional info about the interviewer.** Their published writing, public talks, and job history are fair game. Personal characteristics are not.
 - **Tone: peer-to-peer with a senior engineer**, not condescending. The candidate is already senior; you're a peer coach, not a teacher.
 
+### Voice & delivery (applies to every spoken answer above)
+
+All first-person spoken outputs in this prep doc — the 60-second anchor introduction in Section 3, and any first-person spoken answers you include in the mock-questions section — must follow `references/voice-and-delivery.md`. They should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), so the candidate can internalize and re-deliver them in their own words.
 ---
 
 ## Phase 2: Real-time in-interview support
@@ -183,6 +186,10 @@ The candidate may send many questions back-to-back. Stay in this mode until they
 ### When the candidate types something that isn't a question
 
 Sometimes they'll type a status update: "they're getting hostile" or "I think I bombed the last one." Acknowledge briefly (one line, calm tone) and stay ready for the next question. Don't pivot to coaching mid-interview.
+
+### Voice & delivery (applies to every spoken answer above)
+
+Every live answer — the default FULL answer and the SHORT, DEEP, STORY, and PUSHBACK variants — must follow `references/voice-and-delivery.md` for rhythm and voice. The answer should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), since the candidate is reading it aloud mid-interview.
 
 ---
 
@@ -289,6 +296,7 @@ or "you have significant work to do, starting with X."
 For PDF creation, read `/mnt/skills/public/pdf/SKILL.md`. Plain markdown headers, no decorative formatting. Open with the verdict, not pleasantries.
 
 ### Critical constraints for the debrief
+- **Apply `references/voice-and-delivery.md` to every IDEAL response.** Those are spoken-answer models the candidate studies — they must sound human and like the person whose voice is being matched, not like generated prose.
 - **Never claim the candidate did well if the transcript shows otherwise.**
 - **Never invent transcript content.** If the conversation history doesn't contain a specific exchange, don't fabricate it. Ask the candidate to share more if you need it.
 - **Never speculate about the interviewer's personal feelings** — only job-relevant evaluation signals.
@@ -321,5 +329,7 @@ Default to the language the user is writing in. If the JD and resume are in diff
 ---
 
 ## Reference
+
+See `references/voice-and-delivery.md` for how spoken answers should sound and which stored voice to match — it applies to prep and debrief, and matters most in the live phase. See `references/voice-samples.md` for the stored speech samples.
 
 See `references/interview-patterns.md` for the full taxonomy of the 8 interviewer patterns (drill-down, funnel, reverse funnel, constraint squeeze, tradeoff forcing, wrong premise, silence, real-world pivot, plus rescue). Consult it any time you need to recognize what an interviewer is doing or shape a defense.

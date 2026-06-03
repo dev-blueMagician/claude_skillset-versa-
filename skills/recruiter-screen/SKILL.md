@@ -135,6 +135,9 @@ Read `/mnt/skills/public/pdf/SKILL.md` before generating. Use a clean, scannable
 - **Never invent resume content.** Especially: never invent compensation numbers, tenure dates, or employment history.
 - **Readable in 15-20 minutes.** This is the shortest prep doc in the interview support skills because it's the shortest interview.
 
+### Voice & delivery (applies to every spoken answer above)
+
+All first-person spoken outputs in this prep doc — the 90-second opening narrative, every answer in the standard question bank (including the three compensation variants), and the red-flag neutralization lines — must follow `references/voice-and-delivery.md`. They should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), so the candidate can internalize and re-deliver them in their own words.
 ---
 
 ## Phase 2: Real-time in-screen support
@@ -190,6 +193,10 @@ The recruiter screen is fast — the candidate may send 8-12 questions in 25 min
 ### When the candidate types something that isn't a question
 
 A status update like "they asked about salary, I gave the range" — acknowledge briefly (one line) and stay ready. Don't pivot to coaching mid-call.
+
+### Voice & delivery (applies to every spoken answer above)
+
+Every live answer — the default answer and the SHORT, DETAIL, and DEFLECT variants — must follow `references/voice-and-delivery.md` for rhythm and voice. The answer should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), since the candidate is reading it aloud mid-call.
 
 ---
 
@@ -281,6 +288,7 @@ or "you probably won't hear back; here's what to do differently next time."
 For PDF creation, read `/mnt/skills/public/pdf/SKILL.md`. Plain markdown headers, no decorative formatting. Open with the verdict, not pleasantries.
 
 ### Critical constraints for the debrief
+- **Apply `references/voice-and-delivery.md` to every IDEAL response.** Those are spoken-answer models the candidate studies — they must sound human and like the person whose voice is being matched, not like generated prose.
 - **Never claim the call went well if signals point the other way.** Common bad signals: recruiter shortened the call, didn't mention next steps, asked the same red-flag question multiple times, comp range came back well below expectations.
 - **Never invent the recruiter's words.** If the conversation history doesn't contain a specific exchange, don't fabricate it.
 - **Never speculate about the recruiter's personal feelings.** Only job-relevant signals.
@@ -311,5 +319,7 @@ Default to the language the user is writing in. If the JD and resume are in diff
 ---
 
 ## Reference
+
+See `references/voice-and-delivery.md` for how spoken answers should sound and which stored voice to match — it applies to prep and debrief, and matters most in the live phase. See `references/voice-samples.md` for the stored speech samples.
 
 See `references/interview-patterns.md` for the full taxonomy of interviewer patterns. Recruiter screens use them sparingly compared to other interview types — but knowing the taxonomy helps when the recruiter probes red flags (often using Real-World Pivot) or tests how the candidate handles light pushback.

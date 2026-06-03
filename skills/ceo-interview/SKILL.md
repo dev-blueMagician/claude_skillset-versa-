@@ -174,6 +174,10 @@ Read `/mnt/skills/public/pdf/SKILL.md`. Plain markdown, scannable layout.
 - **The candidate should sound like someone the CEO would invite to dinner.** That's the bar.
 - **Never invent business outcomes or company knowledge.** Stay inside what the user actually provided.
 
+### Voice & delivery (applies to every spoken answer above)
+
+All first-person spoken outputs in this prep doc — the ownership narrative and every answer in the business-level question bank — must follow `references/voice-and-delivery.md`. They should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), so the candidate can internalize and re-deliver them in their own words.
+
 ---
 
 ## Phase 2: Real-time in-interview support
@@ -232,6 +236,10 @@ CEO interviews are typically shorter (20-40 minutes) and faster-paced than CTO i
 ### When the candidate types a status update
 
 Brief acknowledgment, stay ready. No mid-interview coaching.
+
+### Voice & delivery (applies to every spoken answer above)
+
+Every live answer — SHORT, FULL, STORY, OPINION, MISSION — must follow `references/voice-and-delivery.md` for rhythm and voice. The answer should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), since the candidate is reading it aloud mid-interview.
 
 ---
 
@@ -339,6 +347,7 @@ to take into your next CEO interview."
 For PDF creation, read `/mnt/skills/public/pdf/SKILL.md`.
 
 ### Critical constraints for the debrief
+- **Apply `references/voice-and-delivery.md` to every IDEAL response.** Those are spoken-answer models the candidate studies — they must sound human and like the person whose voice is being matched, not like generated prose.
 - **Never claim the interview went well if signals point the other way.** Common bad signs: CEO didn't sell the company, didn't discuss next steps, cut the interview short, didn't ask any "imagine you joined" questions.
 - **Never invent the CEO's words.** If the conversation history doesn't contain a specific exchange, don't fabricate it.
 - **Never speculate about the CEO's personal feelings** — only job-relevant signals.
@@ -374,5 +383,7 @@ Default to the language the user is writing in.
 ---
 
 ## Reference
+
+See `references/voice-and-delivery.md` for how spoken answers should sound and which stored voice to match — it applies to prep and debrief, and matters most in the live phase. See `references/voice-samples.md` for the stored speech samples.
 
 See `references/interview-patterns.md` for the full taxonomy. CEO interviews especially lean on Tradeoff Forcing (testing real opinions), Wrong Premise (stress-testing under pushback), Silence (testing presence and confidence), and Real-World Pivot (testing whether stories are scar tissue or theoretical). Recognize these silently and shape answers to match.

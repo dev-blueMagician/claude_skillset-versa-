@@ -1,6 +1,46 @@
 {
-  "lastUpdated": 1780296726690,
+  "lastUpdated": 1780506126305,
   "skills": [
+    {
+      "skillId": "skill_01M2kS8WY5Yj6Z6XG6oLezo6",
+      "name": "technical-interview",
+      "description": "End-to-end support for technical interviews — the deep-engineering rounds with engineers, architects, staff/principal-level technical screens, and system-design conversations. Use this skill whenever the user mentions a technical interview, engineering interview, system design interview, coding interview, architecture round, or technical screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for an engineering role and asks for interview prep, pastes a technical interview question mid-conversation, or says \"I just had my technical interview.\" Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use this skill for recruiter screens, hiring manager interviews, CTO/VP Engineering interviews, or CEO/founder interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-06-02T08:32:57.856332Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01ExYsWb5zBhdZZc4HXJJ6Z5",
+      "name": "recruiter-screen",
+      "description": "End-to-end support for recruiter screens — the 20-30 minute first call with an internal recruiter or HR partner, before any technical or hiring-manager round. Use this skill whenever the user mentions a recruiter call, recruiter screen, HR screen, phone screen with a recruiter, talent acquisition call, or first round screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the recruiter, pastes a recruiter's question mid-call, or asks how to handle compensation questions, \"why are you leaving,\" tenure gaps, or other recruiter-specific topics. Handles three phases — prep (PDF), live answers in chat (plain text), and post-call debrief (PDF). Do not use for technical interviews, hiring manager interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-06-02T08:24:59.336807Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_01T5JNEGpL3ZdPX3pqbaoxHA",
+      "name": "hiring-manager-interview",
+      "description": "End-to-end support for hiring manager interviews — the conversation with the person the candidate would directly report to. Use this skill whenever the user mentions a hiring manager interview, HM interview, manager interview, interview with their future boss, behavioral interview, or STAR interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the hiring manager, pastes a behavioral question mid-interview, asks how to handle \"tell me about a time when…\" questions, or asks for help with STAR stories. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, deep technical interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-06-02T08:16:31.856792Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_011cH473DZcfQXq47nX1isjy",
+      "name": "cto-interview",
+      "description": "End-to-end support for CTO or VP Engineering interviews — the strategic conversation with the top technical leader, evaluating architectural judgment at organizational scale, technical worldview, position-taking, and cultural contribution. Use this skill whenever the user mentions an interview with a CTO, VP Engineering, VPE, chief technology officer, head of engineering, or executive technical interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for a senior engineering leadership role and mentions an exec round, pastes a strategic question mid-interview (\"what's your view on X technology\"), or asks how to hold a position under pushback. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, individual contributor technical interviews, hiring manager interviews, or CEO/founder interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-06-02T01:13:58.683167Z",
+      "enabled": true
+    },
+    {
+      "skillId": "skill_015koDUzRRH3TJYH2b4RkkpJ",
+      "name": "ceo-interview",
+      "description": "End-to-end support for CEO or founder interviews — the final, high-stakes conversation where the candidate is evaluated on ownership of outcomes, business judgment, mission alignment, and presence under pressure. Use this skill whenever the user mentions an interview with a CEO, founder, co-founder, executive chairman, or the final round with a top executive, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a final round with the CEO, pastes a CEO-style question mid-interview (\"what would you change about us\"), asks how to handle business judgment questions, or asks how to come across with the right energy and presence. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, technical interviews, hiring manager interviews, or CTO interviews — separate skills exist for each.",
+      "creatorType": "user",
+      "updatedAt": "2026-06-02T00:00:04.160074Z",
+      "enabled": true
+    },
     {
       "skillId": "skill_012b3HZ3LAjgARskZXE8HvCa",
       "name": "textbook-author",
@@ -47,46 +87,6 @@
       "description": "Conduct a thorough prior art search for an invention or product idea, producing an element-by-element novelty analysis, a claim chart against the closest references, and design-around suggestions. Use this skill whenever the user describes a product, technology, invention, or feature and asks anything resembling \"is this patentable\", \"find prior art\", \"has this been done before\", \"what patents cover X\", \"novelty search\", \"patent search\", or shares an invention description and wants to know what already exists. Also use proactively whenever the user mentions filing a patent, drafting claims, evaluating whether an idea is new, or clearing a technology before R&D investment, even if they don't use the term \"prior art\".",
       "creatorType": "user",
       "updatedAt": "2026-05-19T11:38:08.552586Z",
-      "enabled": true
-    },
-    {
-      "skillId": "skill_01Fpw6Bg8sY8zTpXtgr6YVjp",
-      "name": "ceo-interview",
-      "description": "End-to-end support for CEO or founder interviews — the final, high-stakes conversation where the candidate is evaluated on ownership of outcomes, business judgment, mission alignment, and presence under pressure. Use this skill whenever the user mentions an interview with a CEO, founder, co-founder, executive chairman, or the final round with a top executive, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a final round with the CEO, pastes a CEO-style question mid-interview (\"what would you change about us\"), asks how to handle business judgment questions, or asks how to come across with the right energy and presence. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, technical interviews, hiring manager interviews, or CTO interviews — separate skills exist for each.",
-      "creatorType": "user",
-      "updatedAt": "2026-05-18T23:52:40.972595Z",
-      "enabled": true
-    },
-    {
-      "skillId": "skill_01NhWxh9prBBKmCzRVYvd2vJ",
-      "name": "cto-interview",
-      "description": "End-to-end support for CTO or VP Engineering interviews — the strategic conversation with the top technical leader, evaluating architectural judgment at organizational scale, technical worldview, position-taking, and cultural contribution. Use this skill whenever the user mentions an interview with a CTO, VP Engineering, VPE, chief technology officer, head of engineering, or executive technical interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for a senior engineering leadership role and mentions an exec round, pastes a strategic question mid-interview (\"what's your view on X technology\"), or asks how to hold a position under pushback. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, individual contributor technical interviews, hiring manager interviews, or CEO/founder interviews — separate skills exist for each.",
-      "creatorType": "user",
-      "updatedAt": "2026-05-18T23:52:37.549926Z",
-      "enabled": true
-    },
-    {
-      "skillId": "skill_01RNQ1fqWBtuzGTSsTGvDd8L",
-      "name": "hiring-manager-interview",
-      "description": "End-to-end support for hiring manager interviews — the conversation with the person the candidate would directly report to. Use this skill whenever the user mentions a hiring manager interview, HM interview, manager interview, interview with their future boss, behavioral interview, or STAR interview, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the hiring manager, pastes a behavioral question mid-interview, asks how to handle \"tell me about a time when…\" questions, or asks for help with STAR stories. Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use for recruiter screens, deep technical interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
-      "creatorType": "user",
-      "updatedAt": "2026-05-18T23:52:17.027023Z",
-      "enabled": true
-    },
-    {
-      "skillId": "skill_01WMNWvrLv35Wnw24hvQDZNv",
-      "name": "recruiter-screen",
-      "description": "End-to-end support for recruiter screens — the 20-30 minute first call with an internal recruiter or HR partner, before any technical or hiring-manager round. Use this skill whenever the user mentions a recruiter call, recruiter screen, HR screen, phone screen with a recruiter, talent acquisition call, or first round screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD and says they have a call with the recruiter, pastes a recruiter's question mid-call, or asks how to handle compensation questions, \"why are you leaving,\" tenure gaps, or other recruiter-specific topics. Handles three phases — prep (PDF), live answers in chat (plain text), and post-call debrief (PDF). Do not use for technical interviews, hiring manager interviews, CTO interviews, or CEO interviews — separate skills exist for each.",
-      "creatorType": "user",
-      "updatedAt": "2026-05-18T23:52:12.750024Z",
-      "enabled": true
-    },
-    {
-      "skillId": "skill_01S6cveXcyDBpxcyCbTQ3pLu",
-      "name": "technical-interview",
-      "description": "End-to-end support for technical interviews — the deep-engineering rounds with engineers, architects, staff/principal-level technical screens, and system-design conversations. Use this skill whenever the user mentions a technical interview, engineering interview, system design interview, coding interview, architecture round, or technical screen, and wants help preparing for it, getting real-time help during it, or debriefing afterward. Also trigger when the user uploads a JD for an engineering role and asks for interview prep, pastes a technical interview question mid-conversation, or says \"I just had my technical interview.\" Handles three phases — prep (PDF), live answers in chat (plain text), and post-interview debrief (PDF). Do not use this skill for recruiter screens, hiring manager interviews, CTO/VP Engineering interviews, or CEO/founder interviews — separate skills exist for each.",
-      "creatorType": "user",
-      "updatedAt": "2026-05-18T23:39:42.782309Z",
       "enabled": true
     },
     {

@@ -166,6 +166,10 @@ Read `/mnt/skills/public/pdf/SKILL.md`. Plain markdown, scannable layout.
 - **Build internal consistency.** If the candidate's answer to "velocity vs quality" implies X, their answer to "tech debt strategy" must be consistent with X. Audit before finalizing the PDF.
 - **Never invent strategic accomplishments.** A CTO will probe and uncover fabrications fast.
 
+### Voice & delivery (applies to every spoken answer above)
+
+All first-person spoken outputs in this prep doc — the strategic narrative, every answer in the strategic question bank, and the stated technical opinions where they are written as spoken answers — must follow `references/voice-and-delivery.md`. They should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), so the candidate can internalize and re-deliver them in their own words.
+
 ---
 
 ## Phase 2: Real-time in-interview support
@@ -224,6 +228,10 @@ Stay in this mode until the candidate signals the interview is over. Track posit
 ### When the candidate types a status update
 
 Brief acknowledgment, stay ready. No mid-interview coaching.
+
+### Voice & delivery (applies to every spoken answer above)
+
+Every live answer — the default FULL answer and the SHORT, DEEP, PUSHBACK, and POSITION:<topic> variants — must follow `references/voice-and-delivery.md` for rhythm and voice. The answer should sound like the specific person whose voice is being matched (that file explains how the candidate selects which stored sample to use, or pastes a fresh one for this session), since the candidate is reading it aloud mid-interview.
 
 ---
 
@@ -327,6 +335,7 @@ or "you have significant work to do before the next round, starting with X."
 For PDF creation, read `/mnt/skills/public/pdf/SKILL.md`.
 
 ### Critical constraints for the debrief
+- **Apply `references/voice-and-delivery.md` to every IDEAL response.** Those are spoken-answer models the candidate studies — they must sound human and like the person whose voice is being matched, not like generated prose.
 - **Never claim the candidate did well if signals point the other way.**
 - **Never invent transcript content.**
 - **Never speculate about the CTO's personal feelings** — only job-relevant signals.
@@ -361,5 +370,7 @@ Default to the language the user is writing in.
 ---
 
 ## Reference
+
+See `references/voice-and-delivery.md` for how spoken answers should sound and which stored voice to match — it applies to prep and debrief, and matters most in the live phase. See `references/voice-samples.md` for the stored speech samples.
 
 See `references/interview-patterns.md` for the full taxonomy. CTO interviews especially lean on Tradeoff Forcing, Wrong Premise (testing whether the candidate will fold under pushback), Silence (testing confidence), and Funnel (testing altitude flexibility). Recognize these silently and shape answers to match.
